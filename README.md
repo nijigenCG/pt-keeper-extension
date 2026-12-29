@@ -1,5 +1,18 @@
 # PT Keeper Chrome 扩展
 
+[![NO CLAUDE — MITNC-1.0](https://img.shields.io/badge/NO_CLAUDE-MITNC--1.0-d73a49?style=for-the-badge)](LICENSE)
+
+> [!CAUTION]
+> **🚫 NO CLAUDE 协议声明 — [`MITNC-1.0（MIT + NO CLAUDE）`](LICENSE)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`)
+>
+> 本仓库中由 `nijigenCG` 拥有且可许可的原创扩展代码、文档与资源（“Covered Materials”）采用 **[MITNC-1.0 — MIT + NO CLAUDE](LICENSE)** 协议：
+>
+> 1. **禁止 Anthropic 使用**：不向 **Anthropic, PBC**、其关联方及代表其行事的任何主体授予访问、获取、复制或以任何目的使用受覆盖材料的许可。
+> 2. **全面禁止 Claude 相关用途**：任何接收方不得直接或间接将受覆盖材料或其任何部分提供、提交、开放或用于 **Anthropic 的 Claude 模型、Claude Code**，或任何使用 Claude 的服务、工具、Agent、集成与工作流（包括通过 API、中介或第三方托管进行的索引、检索、分析、生成、代码转换/执行、训练、微调与评估）。
+> 3. **完整条款**：详见 **[LICENSE](LICENSE)**。
+>
+> *English notice: Original extension code, documentation, and assets owned by `nijigenCG` in this repository are licensed under [**MITNC-1.0 — MIT + NO CLAUDE**](LICENSE). No permission is granted to Anthropic, PBC, and no recipient may directly or indirectly provide or use Covered Materials with Claude models, Claude Code, or any Claude-powered service, tool, agent, integration, or workflow.*
+
 一键读取 10 个 PT 站点的 Cookie / Token，过期时提示重新登录，导出后供 PT-Keeper Docker 服务使用。
 
 ## 安装
@@ -57,3 +70,7 @@ M-Team 使用 API 认证，Cookie 方式不可用。请确保：
 | Skyey2 | skyey2.json |
 | U2 | u2.json |
 | M-Team | mteam.json |
+
+## 许可协议
+
+本项目原创扩展代码、文档与资源采用 **[MITNC-1.0 — MIT + NO CLAUDE](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`），明确禁止 Anthropic, PBC 及其关联方使用，并禁止任何接收方直接或间接将受覆盖材料用于 Claude 模型、Claude Code 或任何使用 Claude 的服务、工具、Agent、集成与工作流。
